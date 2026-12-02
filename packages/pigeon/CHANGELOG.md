@@ -1,5 +1,11 @@
 # @acyort/pigeon
 
+## 1.0.8
+
+### Patch Changes
+
+- 5fcc0f1: fix theme style: archives layout with ellipsis, image height auto, theme toggle always visible
+
 ## 1.0.7
 
 ### Patch Changes
