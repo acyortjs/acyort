@@ -19,7 +19,7 @@
 {% if post.title %}
 <p>
   <a href="{{ _url(post.path) }}">{{ post.title }}</a>
-  {{ _time(post.createdAt, 'MMMM DD') }}
+  <span>{{ _time(post.createdAt, 'MMMM DD') }}</span>
 </p>
 {% else %}
 <h3>{{ post }}</h3>

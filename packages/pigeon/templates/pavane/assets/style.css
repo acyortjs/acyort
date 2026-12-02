@@ -34,7 +34,7 @@ body {
   transition: all .3s ease;
 }
 .menu.opened .theme-toggle {
-  display: none;
+  /* display: none; */
 }
 .menu .theme-toggle:hover {
   background: rgb(56, 56, 56);
@@ -65,9 +65,6 @@ html.dark, html.dark body {
 }
 html.dark .theme-toggle {
   color: #d6dae2;
-}
-html.dark .theme-toggle:hover {
-  background: rgba(255, 255, 255, .1);
 }
 html.dark .header {
   background: #232838;
@@ -751,6 +748,7 @@ ul {
   max-width: 100%;
   box-sizing: content-box;
   background-color: #fff;
+  height: auto;
 }
 .markdown-body hr {
   border-bottom-color: #eee;
@@ -909,8 +907,12 @@ ul {
   margin-bottom: 15px;
   color: #888;
   font-size: 15px;
+  gap: 12px;
+  white-space: nowrap;
 }
 .archives a {
+  overflow: hidden;
+  text-overflow: ellipsis;
   color: #333;
 }
 
